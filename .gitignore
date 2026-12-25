@@ -1,0 +1,45 @@
+# Local configuration and camera access
+.env
+.env.*
+*.key
+access.key.*
+*.pem
+id_rsa
+id_ed25519
+id_ecdsa
+*.[pP]12
+*.pfx
+*.pid
+*.log
+access-url*
+
+# Local recordings, live test captures and packages
+/artifacts/
+*.wav
+*.raw
+*.pcm
+*.mp4
+*.mkv
+*.tar
+*.tar.gz
+*.tgz
+._*
+
+# Local deployment and packaging
+/deploy.sh
+/pack.sh
+/app/service.sh
+
+# Local verification, tests and development settings
+/app/verify.py
+/tests/
+/pyproject.toml
+
+# Development
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+node_modules/
+.DS_Store
