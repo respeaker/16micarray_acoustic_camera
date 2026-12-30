@@ -16,6 +16,9 @@ V0.4 runs on **reCamera Pro**. Select a frequency band in your browser to locate
 
 ## Quick start
 
+> [!IMPORTANT]
+> Before first use, set the reCamera Pro USB OTG port to **Host mode** so the camera can detect the 16 Mic Array. See the [firmware guide](firmware/README.md) to check USB audio support and flash the kernel if needed.
+
 **Use a trusted LAN only.** Anyone who can reach port 8093 can view live video and change shared settings. There is no login or transport encryption. Keep this port off the public internet.
 
 ### 1. Check the USB sound card
